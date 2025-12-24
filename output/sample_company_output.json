@@ -1,0 +1,92 @@
+{
+  "company": {
+    "name": "Anthropic",
+    "industry": "Artificial Intelligence and Machine Learning",
+    "size": "201-500 employees",
+    "location": "San Francisco, CA"
+  },
+  "employees": [
+    {
+      "name": "Dario Amodei",
+      "title": "CEO & Co-Founder",
+      "profileUrl": "https://www.linkedin.com/in/dario-amodei",
+      "location": "San Francisco Bay Area",
+      "seniority": "C-Level",
+      "department": "Other"
+    },
+    {
+      "name": "Daniela Amodei",
+      "title": "President & Co-Founder",
+      "profileUrl": "https://www.linkedin.com/in/daniela-amodei",
+      "location": "San Francisco Bay Area",
+      "seniority": "C-Level",
+      "department": "Other"
+    },
+    {
+      "name": "Chris Olah",
+      "title": "Research Scientist",
+      "profileUrl": "https://www.linkedin.com/in/chrisolah",
+      "location": "San Francisco Bay Area",
+      "seniority": "Mid-Level",
+      "department": "Engineering"
+    },
+    {
+      "name": "Tom Brown",
+      "title": "Head of Scaling Research",
+      "profileUrl": "https://www.linkedin.com/in/tom-brown-ai",
+      "location": "San Francisco Bay Area",
+      "seniority": "VP/Director",
+      "department": "Engineering"
+    },
+    {
+      "name": "Jared Kaplan",
+      "title": "Chief Science Officer",
+      "profileUrl": "https://www.linkedin.com/in/jared-kaplan",
+      "location": "San Francisco Bay Area",
+      "seniority": "C-Level",
+      "department": "Engineering"
+    },
+    {
+      "name": "Sam McCandlish",
+      "title": "Research Team Lead",
+      "profileUrl": "https://www.linkedin.com/in/sam-mccandlish",
+      "location": "San Francisco Bay Area",
+      "seniority": "Senior",
+      "department": "Engineering"
+    },
+    {
+      "name": "Jack Clark",
+      "title": "Head of Policy",
+      "profileUrl": "https://www.linkedin.com/in/jackclarknyc",
+      "location": "San Francisco Bay Area",
+      "seniority": "VP/Director",
+      "department": "Other"
+    },
+    {
+      "name": "Amanda Askell",
+      "title": "Researcher",
+      "profileUrl": "https://www.linkedin.com/in/amanda-askell",
+      "location": "San Francisco Bay Area",
+      "seniority": "Mid-Level",
+      "department": "Engineering"
+    },
+    {
+      "name": "Alex Tamkin",
+      "title": "Research Scientist",
+      "profileUrl": "https://www.linkedin.com/in/alextamkin",
+      "location": "San Francisco Bay Area",
+      "seniority": "Mid-Level",
+      "department": "Engineering"
+    },
+    {
+      "name": "Sarah Johnson",
+      "title": "Senior Software Engineer",
+      "profileUrl": "https://www.linkedin.com/in/sarah-johnson-ai",
+      "location": "San Francisco Bay Area",
+      "seniority": "Senior",
+      "department": "Engineering"
+    }
+  ],
+  "scrapedAt": "2025-12-23T10:30:45.123Z",
+  "totalEmployees": 10
+}

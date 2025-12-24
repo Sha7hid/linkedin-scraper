@@ -1,0 +1,64 @@
+{
+  "name": "Dario Amodei",
+  "headline": "CEO & Co-Founder at Anthropic | Building safe, beneficial AI systems",
+  "location": "San Francisco Bay Area",
+  "connections": "500+ connections",
+  "about": "I'm the CEO and co-founder of Anthropic, where we're working to build AI systems that are safe, beneficial, and understandable. Previously, I was VP of Research at OpenAI, where I led the teams that developed GPT-2 and GPT-3. My research focuses on large language models, reinforcement learning from human feedback, and AI safety. I have a PhD in physics from Princeton and care deeply about ensuring that transformative AI benefits humanity.",
+  "experience": [
+    {
+      "title": "CEO & Co-Founder",
+      "company": "Anthropic",
+      "duration": "2021 - Present · 4 yrs",
+      "location": "San Francisco Bay Area"
+    },
+    {
+      "title": "VP of Research",
+      "company": "OpenAI",
+      "duration": "2016 - 2021 · 5 yrs",
+      "location": "San Francisco Bay Area"
+    },
+    {
+      "title": "Research Scientist",
+      "company": "Google Brain",
+      "duration": "2015 - 2016 · 1 yr",
+      "location": "Mountain View, CA"
+    },
+    {
+      "title": "Research Fellow",
+      "company": "Baidu Research",
+      "duration": "2014 - 2015 · 1 yr",
+      "location": "Sunnyvale, CA"
+    }
+  ],
+  "education": [
+    {
+      "school": "Princeton University",
+      "degree": "PhD, Physics",
+      "dates": "2006 - 2012"
+    },
+    {
+      "school": "Stanford University",
+      "degree": "Bachelor of Science (BS), Physics",
+      "dates": "2002 - 2006"
+    }
+  ],
+  "skills": [
+    "Machine Learning",
+    "Deep Learning",
+    "Artificial Intelligence",
+    "Natural Language Processing",
+    "Reinforcement Learning",
+    "Python",
+    "TensorFlow",
+    "PyTorch",
+    "AI Safety",
+    "Research",
+    "Neural Networks",
+    "Large Language Models",
+    "Computer Vision",
+    "Algorithm Development",
+    "Scientific Computing"
+  ],
+  "profileUrl": "https://www.linkedin.com/in/dario-amodei",
+  "scrapedAt": "2025-12-23T10:35:22.456Z"
+}
